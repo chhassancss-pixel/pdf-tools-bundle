@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Resume Builder - PDF Tools</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/pdf-lib/1.17.1/pdf-lib.min.js"></script>
+<script src="js/main.js"></script>
+
+<body>
+
+  <header>
+    <h1>Resume Builder</h1>
+    <p>Create your resume in PDF</p>
+  </header>
+
+  <main>
+
+    <a href="index.html" style="display:inline-block;margin-bottom:15px;color:#0d6efd;">
+      ← Back to Home
+    </a>
+
+    <div class="tool">
+
+  <h2>Split PDF</h2>
+
+  <input type="file" id="splitPdfFile" accept="application/pdf">
+
+  <input type="number" id="splitPage" placeholder="Split after page number">
+
+  <button onclick="splitPDF()">Split PDF</button>
+
+</div>
+
+  </main>
+
+  <footer>
+    <p>© 2025 PDF Tools Bundle</p>
+  </footer>
+
+</body>
+</html>

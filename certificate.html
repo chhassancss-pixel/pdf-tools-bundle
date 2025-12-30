@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Resume Builder - PDF Tools</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+<script src="js/main.js"></script>
+
+<body>
+
+  <header>
+    <h1>Resume Builder</h1>
+    <p>Create your resume in PDF</p>
+  </header>
+
+  <main>
+
+    <a href="index.html" style="display:inline-block;margin-bottom:15px;color:#0d6efd;">
+      ← Back to Home
+    </a>
+
+  <div class="tool">
+
+  <h2>Certificate Generator</h2>
+
+  <input type="text" id="studentName" placeholder="Student Name">
+  <input type="text" id="courseName" placeholder="Course / Event Name">
+  <input type="date" id="certDate">
+
+  <button onclick="generateCertificate()">Generate Certificate PDF</button>
+
+</div>
+  </main>
+
+  <footer>
+    <p>© 2025 PDF Tools Bundle</p>
+  </footer>
+
+</body>
+</html>

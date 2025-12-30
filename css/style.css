@@ -1,0 +1,175 @@
+/* Reset default browser style */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+/* Body */
+body {
+  background-color: #f4f6f8;
+  color: #333;
+}
+
+/* Header */
+header {
+  background-color: #0d6efd;
+  color: white;
+  text-align: center;
+  padding: 20px;
+}
+
+header h1 {
+  margin-bottom: 5px;
+}
+
+/* Main container */
+main {
+  max-width: 1000px;
+  margin: 30px auto;
+  padding: 15px;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 20px;
+}
+
+/* Tool card */
+.tool {
+  background: white;
+  padding: 20px;
+  border-radius: 8px;
+  text-align: center;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+  transition: transform 0.2s ease;
+}
+
+.tool:hover {
+  transform: translateY(-5px);
+}
+
+/* Tool link */
+.tool a {
+  text-decoration: none;
+  color: #0d6efd;
+  font-size: 18px;
+  font-weight: bold;
+}
+
+.tool p {
+  margin-top: 10px;
+  font-size: 14px;
+  color: #555;
+}
+
+/* Footer */
+footer {
+  text-align: center;
+  padding: 15px;
+  background: #e9ecef;
+  font-size: 14px;
+}
+/* Form styling */
+.tool h2 {
+  margin-bottom: 15px;
+  color: #0d6efd;
+}
+
+.tool input,
+.tool textarea {
+  width: 100%;
+  padding: 10px;
+  margin-top: 10px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  font-size: 14px;
+}
+
+.tool textarea {
+  min-height: 80px;
+  resize: vertical;
+}
+
+.tool button {
+  margin-top: 15px;
+  padding: 12px;
+  width: 100%;
+  background-color: #0d6efd;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.tool button:hover {
+  background-color: #0b5ed7;
+}
+/* Invoice specific improvements */
+.tool h2 {
+  text-align: center;
+}
+
+.tool input[type="date"] {
+  color: #555;
+}
+
+/* Invoice layout feel */
+.tool {
+  max-width: 500px;
+  margin: auto;
+}
+
+/* Better spacing for invoice fields */
+.tool input {
+  margin-bottom: 8px;
+}
+
+/* Invoice button */
+.tool button {
+  margin-top: 20px;
+  font-weight: bold;
+}
+/* ===== BRAND POLISH ===== */
+
+header {
+  box-shadow: 0 2px 8px rgba(0,0,0,0.15);
+}
+
+header p {
+  font-size: 14px;
+  opacity: 0.9;
+}
+
+/* Tool page title spacing */
+header h1 {
+  font-size: 24px;
+}
+/* Better input focus */
+.tool input:focus,
+.tool textarea:focus {
+  outline: none;
+  border-color: #0d6efd;
+  box-shadow: 0 0 0 2px rgba(13,110,253,0.2);
+}
+
+/* Button active feel */
+.tool button:active {
+  transform: scale(0.98);
+}
+/* Homepage cards enhancement */
+.tool {
+  cursor: pointer;
+}
+
+.tool:hover {
+  box-shadow: 0 6px 16px rgba(0,0,0,0.12);
+}
+
+footer {
+  color: #666;
+}
+
+footer p {
+  font-size: 13px;
+}
